@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thao nail</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background-color: #fff5f8; /* BACKGROUND MÀU ĐƠN GIẢN */
+        color: #333;
+      }
+
+      /* HERO */
+      .hero {
+        height: 100vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+          url("banner.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+        flex-direction: column;
+      }
+
+      .hero h1 {
+        font-size: 60px;
+      }
+
+      .hero p {
+        font-size: 20px;
+        margin: 10px 0 20px;
+      }
+
+      .btn {
+        background: #ff4d7d;
+        padding: 12px 25px;
+        border-radius: 30px;
+        color: white;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #ff1f5a;
+      }
+
+      /* NAV */
+      nav {
+        position: sticky;
+        top: 0;
+        background: white;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 15px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+      }
+
+      /* SECTION */
+      section {
+        padding: 80px 10%;
+      }
+
+      /* TITLE */
+      .title {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .title h2 {
+        font-size: 36px;
+        color: #ff4d7d;
+      }
+
+      /* ABOUT */
+      .about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+      }
+
+      /* 🛠️ SỬA TẠI ĐÂY: Giúp ảnh giữ nguyên nội dung, tự co giãn theo tỷ lệ gốc */
+      .about img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        border-radius: 20px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      /* SERVICES */
+      .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+      }
+
+      /* 🛠️ SỬA TẠI ĐÂY: Nếu bạn muốn ảnh dịch vụ cũng không bị mất nội dung */
+      .card img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+
+      .card-content {
+        padding: 15px;
+      }
+
+      .card-content h3 {
+        color: #ff4d7d;
+        margin-bottom: 8px;
+      }
+
+      /* GALLERY */
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+      }
+
+      /* 🛠️ SỬA TẠI ĐÂY: Giữ nguyên ảnh gốc trong bộ sưu tập */
+      .gallery img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        border-radius: 15px;
+        transition: 0.3s;
+      }
+
+      .gallery img:hover {
+        transform: scale(1.05);
+      }
+
+      /* CONTACT */
+      .contact {
+        background: #ffe6ee;
+        text-align: center;
+        padding: 40px;
+        border-radius: 20px;
+      }
+
+      /* FOOTER */
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #222;
+        color: white;
+      }
+
+      /* MOBILE */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 40px;
+        }
+        .about {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="hero">
+      <h1>BICH THAO NAIL</h1>
+      <p>Nail - Mi - Goi dau</p>
+      <a href="#services" class="btn">Xem Dịch Vụ</a>
+    </div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+      <div class="title"><h2>Giới Thiệu</h2></div>
+
+      <div class="about">
+        <img
+          src="img/Gemini_Generated_Image_wpmhnowpmhnowpmh.png"
+          alt="Giới thiệu"
+        />
+        <div>
+          <h3>Beauty Salon</h3>
+          <p>Không gian làm đẹp hiện đại, nhẹ nhàng và chuyên nghiệp.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="title"><h2>Dịch Vụ</h2></div>
+
+      <div class="services">
+        <div class="card">
+          <img
+            src="img/mau-nail-dep-cho-mua-giang-sinh-21-1024x1024.jpg"
+            alt="Làm móng"
+          />
+          <div class="card-content">
+            <h3>Làm Móng</h3>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="img/59a9bb1c7270f2ee4c2f4bafce6e0fa8.jpg" alt="Nối mi" />
+          <div class="card-content">
+            <h3>Nối Mi</h3>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="img/mau-nail-dep-cho-mua-giang-sinh-8-1024x1024.jpg"
+            alt="Massage"
+          />
+          <div class="card-content">
+            <h3>Massage</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="title"><h2>Hình Ảnh</h2></div>
+
+      <div class="gallery">
+        <img
+          src="img/mau-nail-dep-sang-chanh-19-jpg-1702537584-14122023140624.webp"
+          alt="Nail 1"
+        />
+        <img src="img/mau-nail-co-dau-mau-hong-dep-2.jpg" alt="Nail 2" />
+        <img
+          src="img/z4222454037251_75ed02efd682dddfb25a405268971529-1024x1024.jpg"
+          alt="Nail 3"
+        />
+        <img src="img/mau-nail-dep-nhe-nhang-1-1.jpg" alt="Nail 4" />
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <h2>Liên Hệ</h2>
+        <p>📍 Hà Nội</p>
+        <p>📞 0123 456 789</p>
+        <p>⏰ 8:00 - 21:00</p>
+      </div>
+    </section>
+
+    <footer>© 2026 Beauty Salon</footer>
+  </body>
+</html>
